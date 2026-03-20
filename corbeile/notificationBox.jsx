@@ -4,8 +4,8 @@ import { StyleSheet,Text, View, ImageBackground, ScrollView, Platform,
 import { Divider } from "react-native-paper";
 import { useQuery } from '@tanstack/react-query';
 import AwesomeAlert from 'react-native-awesome-alerts';
-import { API_URL } from '../config/env';
-import { loadData } from '../config/script';
+import { API_URL } from '../src/config/env';
+import { loadData } from '../src/config/script';
 import Icon from 'react-native-vector-icons/Ionicons';
 
 export default function NotificationBox(){

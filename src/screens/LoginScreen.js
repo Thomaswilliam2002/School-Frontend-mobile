@@ -10,7 +10,7 @@ import {
 } from 'react-native';
 import { showMessage } from "react-native-flash-message";
 import AwesomeAlert from 'react-native-awesome-alerts';
-import { saveData, userHistory} from '../config/script';
+import { saveData, saveInfos, userHistory} from '../config/script';
 import { API_URL } from '../config/env';
 
 export default function LoginScreen({ navigation }) {
@@ -53,6 +53,9 @@ export default function LoginScreen({ navigation }) {
         setLoading(false);
         // On sauvegarde les données de l'utilisateur
         saveData(data.data);
+        console.log('data', data);
+        // on sauvegarde le token
+        saveInfos("token", data.access);
         // On sauvegarde l'historique
         userHistory(data.data);
         // On redirige vers l'accueil
